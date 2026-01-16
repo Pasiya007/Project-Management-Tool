@@ -1,0 +1,36 @@
+#listBox{
+    height: auto;
+    width: 295px;
+    background-color:rgb(36, 0, 62);
+    border:1px solid black;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+
+}
+
+.taskTextBox{
+    height: 20px;
+    width: 230px;
+    align-self: left;
+    background-color:azure;
+    border:1px solid black;
+    border-radius: 10px 0px 0px 10px;
+    margin-top: 5px;
+    margin-left: 5px;
+    padding: 10px;
+ 
+    margin-right: none;
+
+}
+
+#addBtn{
+    border-top-right-radius:10px;
+    border-bottom-right-radius:10px;
+    border: none;
+    width: 30px;
+    height: 40px;
+    margin-left: none;
+    background-color: dodgerblue;
+    color: white;
+}
