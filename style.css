@@ -1,36 +1,68 @@
 #listBox{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start; 
+    gap: 20px;
+}
+
+.listMain{
     height: auto;
     width: 295px;
     background-color:rgb(36, 0, 62);
     border:1px solid black;
-    border-radius: 10px;
+    border-radius: 20px;
     margin: 10px;
     padding: 10px;
 
 }
 
+#taskBox{
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    width: 100%;
+    margin-top: 10px;
+}
+
 .taskTextBox{
+    flex: 1;
     height: 20px;
-    width: 230px;
     align-self: left;
     background-color:azure;
     border:1px solid black;
     border-radius: 10px 0px 0px 10px;
-    margin-top: 5px;
-    margin-left: 5px;
     padding: 10px;
- 
     margin-right: none;
 
 }
 
 #addBtn{
-    border-top-right-radius:10px;
-    border-bottom-right-radius:10px;
+    height: 40px;      
+    width: 40px;    
     border: none;
-    width: 30px;
-    height: 40px;
-    margin-left: none;
     background-color: dodgerblue;
     color: white;
+    border-radius: 0px 10px 10px 0px; 
+ 
 }
+
+#listAddBtn{
+    height: 75px;
+    width: 295px;
+    background-color:rgba(3, 133, 220, 0.285);
+    border:none;
+    border-radius: 20px;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+#insideListAdd{
+    height: 20px;
+    flex: 1;
+    background-color:rgba(167, 208, 217, 0.337);
+    border:1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+

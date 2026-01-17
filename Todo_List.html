@@ -8,20 +8,34 @@
 </head>
 <body>
     <div>
-        <div id="listBox">
-            <div id="listTopic">
-                
-            </div>
-            <div id="container">
-                <div id="taskBox">
-                    <input type="textbox" class="taskTextBox" id="taskTextBox" name="" placeholder="Add task">
-                    <button id="addBtn" onclick="addTask()">+</button>
+        <div class="listBox" id="listBox">
+            <div class="listMain" id="listMain">
+
+                <div id="listTopic">
                     
                 </div>
+
+                <div id="container">
+                    <div id="taskBox">
+                        <input type="textbox" class="taskTextBox" id="taskTextBox" name="" placeholder="Add task">
+                        <button id="addBtn" onclick="addTask(this)">+</button>  
+                    </div>
+                </div>
+
             </div>
-            
-        </div>
+
+            <div class="listAdd" id="listAdd">
+                
+                    <button id="listAddBtn" onclick="addList(this)">
+                        <div id="insideListAdd">Add List</div>
+                    </button>
+                
+            </div>
+
+        </div>    
     </div>
+
+    
 
     <script src="script.js"></script>
 </body>
